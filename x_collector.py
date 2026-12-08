@@ -69,6 +69,12 @@ except json.JSONDecodeError:
     APIFY_X_EXTRA_INPUT = {}
 COST_PER_1K = {"twitterapi": 0.15, "apify": 0.40}          # USD per 1,000 tweets (check current prices)
 
+# The brands MediaPulse's subscribers track (their keywords and competitors), read from its API so a new client is
+# collected on X from its first day, without a code change here. Needs the same INTERNAL_API_KEY as the API on Render.
+TRACKED_TERMS_URL = os.environ.get("TRACKED_TERMS_URL", "https://mediapulse-ys9z.onrender.com/api/internal/tracked-terms")
+INTERNAL_API_KEY = os.environ.get("INTERNAL_API_KEY", "")
+MIN_TRACKED_TERM_CHARS = 4                                  # shorter terms match too much of X to search on their own
+
 # ─────────────────────────────────────────────────────────────────────────────
 # BRAND REGISTRY
 #   terms     words/phrases matched in tweet text (word boundaries; acronyms of ≤4 capitals are
@@ -223,6 +229,33 @@ RISK_PATTERNS = {k: compile_words(v) for k, v in RISK_FLAGS.items()}
 HANDLE_RE = re.compile(r"^[A-Za-z0-9_]{1,15}$")
 
 
+def tracked_brands(known: dict[str, dict]) -> dict[str, dict]:
+    """One client brand per MediaPulse tracked term that no brand here already covers. Never fails the run: without the
+    key, or if the API is down, the built-in brands are collected as before."""
+    if not (TRACKED_TERMS_URL and INTERNAL_API_KEY):
+        return {}
+    try:
+        r = httpx.get(TRACKED_TERMS_URL, headers={"X-Internal-Key": INTERNAL_API_KEY}, timeout=90)  # Render may be waking up
+        r.raise_for_status()
+        rows = r.json().get("terms") or []
+    except Exception as exc:
+        log.warning(f"Tracked terms not loaded from MediaPulse ({exc!r}); collecting the built-in brands only")
+        return {}
+    covered = {n.lower() for n in known} | {t.lower() for b in known.values() for t in b.get("terms", [])}
+    # one word of a listed brand's name ("Equity" of "Equity Bank", "Kenya" of "Airtel Kenya") is that brand's search
+    # already, or far too common to search alone
+    words = {w for t in covered for w in t.split()}
+    out: dict[str, dict] = {}
+    for row in rows:
+        term = " ".join(str(row.get("display") or row.get("term") or "").split())
+        if len(term) < MIN_TRACKED_TERM_CHARS or term.lower() in covered or term.lower() in words:
+            continue
+        covered.add(term.lower())
+        out[term] = {"terms": [term], "handles": [], "hashtags": [], "client": True, "tracked": True}
+    log.info(f"Loaded {len(out)} tracked term(s) from MediaPulse ({len(rows)} listed, the rest already covered)")
+    return out
+
+
 def load_brands() -> dict[str, dict]:
     brands = {k: dict(v) for k, v in BRANDS.items()}
     path = os.environ.get("BRANDS_FILE")
@@ -236,6 +269,7 @@ def load_brands() -> dict[str, dict]:
         if name.strip():
             brands[name.strip()] = {"terms": [t.strip() for t in (terms or name).split("|") if t.strip()],
                                     "handles": [], "hashtags": []}
+    brands.update(tracked_brands(brands))
     clean = {}
     for name, b in brands.items():
         handles = []
@@ -793,25 +827,32 @@ def q_atom(term: str) -> str:
 
 def build_queries(brands: dict[str, dict]) -> list[dict]:
     """Packs brand atoms into OR-queries no longer than MAX_QUERY_CHARS. Each query remembers which
-    brands it covers (for logs) and gets a stable key (for since_time state)."""
-    atoms: list[tuple[str, str]] = []
+    brands it covers (for logs) and gets a stable key (for since_time state).
+
+    A listed client gets searches of its own: sharing one with a busy brand used up the page cap on every run and hid
+    the client's posts (Mastercard Foundation with Safaricom, 24-25 Nov 2026). Clients run first, then the terms
+    MediaPulse tracks, then everything else, so the per-run tweet cap never starves a client."""
+    groups: dict[str, list[tuple[str, str]]] = {}
     for name, b in brands.items():
+        group = "tracked" if b.get("tracked") else f"client:{name}" if b.get("client") else "other"
         seen = set()
         for a in ([q_atom(t) for t in b["terms"]] + [f"@{h}" for h in b["handles"]] +
                   [f"from:{h}" for h in b["handles"]] + [f"#{t}" for t in b["hashtags"]]):
             if a.lower() not in seen:
                 seen.add(a.lower())
-                atoms.append((name, a))
+                groups.setdefault(group, []).append((name, a))
     suffix_len = 60                                     # room for -filter:retweets since_time:…
-    queries, cur, cur_brands = [], [], set()
-    for name, a in atoms:
-        if cur and len(" OR ".join(cur + [a])) + suffix_len > MAX_QUERY_CHARS:
+    queries = []
+    for group in sorted(groups, key=lambda g: (not g.startswith("client:"), g != "tracked")):
+        cur, cur_brands = [], set()
+        for name, a in groups[group]:
+            if cur and len(" OR ".join(cur + [a])) + suffix_len > MAX_QUERY_CHARS:
+                queries.append({"kind": "brand", "body": " OR ".join(cur), "brands": sorted(cur_brands)})
+                cur, cur_brands = [], set()
+            cur.append(a)
+            cur_brands.add(name)
+        if cur:
             queries.append({"kind": "brand", "body": " OR ".join(cur), "brands": sorted(cur_brands)})
-            cur, cur_brands = [], set()
-        cur.append(a)
-        cur_brands.add(name)
-    if cur:
-        queries.append({"kind": "brand", "body": " OR ".join(cur), "brands": sorted(cur_brands)})
     for topic, body in TOPIC_QUERIES.items():
         queries.append({"kind": "topic", "body": body, "brands": [], "topic": topic})
     for q in queries:

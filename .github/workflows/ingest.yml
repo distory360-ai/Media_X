@@ -26,6 +26,7 @@ jobs:
       X_BACKEND: "auto"                 # auto = twitterapi.io first, Apify if it refuses | twitterapi | apify
       DATABASE_URL: ${{ secrets.DATABASE_URL }}            # Neon connection string
       SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}  # optional alerts
+      INTERNAL_API_KEY: ${{ secrets.INTERNAL_API_KEY }}    # same value as on Render: adds every brand MediaPulse clients track
       X_MAX_TWEETS_PER_RUN: "2000"      # hard cap per run: ≈ $0.30 on twitterapi.io, ≈ $0.80 on Apify
       X_MAX_PAGES_PER_QUERY: "15"
       APIFY_X_MAX_ITEMS: "300"
