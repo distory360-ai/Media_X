@@ -230,14 +230,16 @@ HANDLE_RE = re.compile(r"^[A-Za-z0-9_]{1,15}$")
 
 
 def tracked_brands(known: dict[str, dict]) -> dict[str, dict]:
-    """One client brand per MediaPulse tracked term that no brand here already covers. Never fails the run: without the
-    key, or if the API is down, the built-in brands are collected as before."""
+    """One client brand per MediaPulse tracked term that no brand here already covers, with the client's own X accounts
+    (Settings → Your social accounts) when the term is one of its keywords. Never fails the run: without the key, or if
+    the API is down, the built-in brands are collected as before."""
     if not (TRACKED_TERMS_URL and INTERNAL_API_KEY):
         return {}
     try:
         r = httpx.get(TRACKED_TERMS_URL, headers={"X-Internal-Key": INTERNAL_API_KEY}, timeout=90)  # Render may be waking up
         r.raise_for_status()
         rows = r.json().get("terms") or []
+        clients = r.json().get("clients") or []
     except Exception as exc:
         log.warning(f"Tracked terms not loaded from MediaPulse ({exc!r}); collecting the built-in brands only")
         return {}
@@ -245,13 +247,17 @@ def tracked_brands(known: dict[str, dict]) -> dict[str, dict]:
     # one word of a listed brand's name ("Equity" of "Equity Bank", "Kenya" of "Airtel Kenya") is that brand's search
     # already, or far too common to search alone
     words = {w for t in covered for w in t.split()}
+    known_handles = {h.lower().lstrip("@") for b in known.values() for h in b.get("handles", [])}
+    handles = {" ".join(str(t).split()).lower(): [h for h in (c.get("accounts") or {}).get("x") or []
+                                                  if h.lower() not in known_handles]
+               for c in clients for t in c.get("terms") or []}
     out: dict[str, dict] = {}
     for row in rows:
         term = " ".join(str(row.get("display") or row.get("term") or "").split())
         if len(term) < MIN_TRACKED_TERM_CHARS or term.lower() in covered or term.lower() in words:
             continue
         covered.add(term.lower())
-        out[term] = {"terms": [term], "handles": [], "hashtags": [], "client": True, "tracked": True}
+        out[term] = {"terms": [term], "handles": handles.get(term.lower(), []), "hashtags": [], "client": True, "tracked": True}
     log.info(f"Loaded {len(out)} tracked term(s) from MediaPulse ({len(rows)} listed, the rest already covered)")
     return out
 
