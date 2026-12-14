@@ -1,0 +1,2702 @@
+[
+{
+"handle": "deebsmagazine",
+"name": "Deebs",
+"country": "AO",
+"wikidata": "Q131404410"
+},
+{
+"handle": "HoldOnAngola",
+"name": "Hold On Angola",
+"country": "AO",
+"wikidata": "Q137756361"
+},
+{
+"handle": "bf1tv",
+"name": "BF1",
+"country": "BF",
+"wikidata": "Q113833718"
+},
+{
+"handle": "Faso7_BF",
+"name": "Faso7",
+"country": "BF",
+"wikidata": "Q124051144"
+},
+{
+"handle": "Lefaso_net",
+"name": "LeFaso.net",
+"country": "BF",
+"wikidata": "Q21129743"
+},
+{
+"handle": "WakatSera",
+"name": "Wakat Séra",
+"country": "BF",
+"wikidata": "Q117842856"
+},
+{
+"handle": "Abpbj",
+"name": "Agence Bénin Presse",
+"country": "BJ",
+"wikidata": "Q16525411"
+},
+{
+"handle": "banoutobenin",
+"name": "Banouto",
+"country": "BJ",
+"wikidata": "Q119889397"
+},
+{
+"handle": "crystalnwes4",
+"name": "Crystal news",
+"country": "BJ",
+"wikidata": "Q139504013"
+},
+{
+"handle": "lntribune",
+"name": "La Nouvelle Tribune",
+"country": "BJ",
+"wikidata": "Q3211145"
+},
+{
+"handle": "gabz_fm",
+"name": "Gabz FM",
+"country": "BW",
+"wikidata": "Q114677957"
+},
+{
+"handle": "therealyaronafm",
+"name": "Yarona FM",
+"country": "BW",
+"wikidata": "Q8049446"
+},
+{
+"handle": "Lepointcd",
+"name": "LePoint.cd",
+"country": "CD",
+"wikidata": "Q142087500"
+},
+{
+"handle": "MadiTVAfrica",
+"name": "Madi TV",
+"country": "CD",
+"wikidata": "Q110565518"
+},
+{
+"handle": "mediacongo",
+"name": "Mediacongo.net",
+"country": "CD",
+"wikidata": "Q142195623"
+},
+{
+"handle": "radiomariardc",
+"name": "Radio Maria Congo-Kinshasa",
+"country": "CD",
+"wikidata": "Q25695090"
+},
+{
+"handle": "radiookapi",
+"name": "Radio Okapi",
+"country": "CD",
+"wikidata": "Q668151"
+},
+{
+"handle": "talents2kincd",
+"name": "Talents2kin",
+"country": "CD",
+"wikidata": "Q134821850"
+},
+{
+"handle": "RadioNdekeLuka",
+"name": "Radio Ndeke Luka",
+"country": "CF",
+"wikidata": "Q2373328"
+},
+{
+"handle": "africanews",
+"name": "Africanews",
+"country": "CG",
+"wikidata": "Q17434169"
+},
+{
+"handle": "lmtvt",
+"name": "Lumière du Monde Télévision",
+"country": "CI",
+"wikidata": "Q97160240"
+},
+{
+"handle": "ntv_ivoire",
+"name": "Notre TV",
+"country": "CI",
+"wikidata": "Q109315140"
+},
+{
+"handle": "canal2inter",
+"name": "canal 2 International",
+"country": "CM",
+"wikidata": "Q16535398"
+},
+{
+"handle": "asemanacv",
+"name": "A Semana",
+"country": "CV",
+"wikidata": "Q4659400"
+},
+{
+"handle": "RecordCaboVerde",
+"name": "RecordTV Cabo Verde",
+"country": "CV",
+"wikidata": "Q10377491"
+},
+{
+"handle": "AL24newschannel",
+"name": "AL24news",
+"country": "DZ",
+"wikidata": "Q109371603"
+},
+{
+"handle": "alatlastv",
+"name": "Alatlas TV",
+"country": "DZ",
+"wikidata": "Q16120176"
+},
+{
+"handle": "algerie360",
+"name": "Algérie 360",
+"country": "DZ",
+"wikidata": "Q120167298"
+},
+{
+"handle": "algeriecanal",
+"name": "Canal Algérie",
+"country": "DZ",
+"wikidata": "Q2935904"
+},
+{
+"handle": "AlgerienneTv",
+"name": "Algerian Television",
+"country": "DZ",
+"wikidata": "Q3046059"
+},
+{
+"handle": "CoranDz",
+"name": "Algeria Quran Radio",
+"country": "DZ",
+"wikidata": "Q12182053"
+},
+{
+"handle": "djurdjuratv",
+"name": "Djurdjura TV",
+"country": "DZ",
+"wikidata": "Q16120360"
+},
+{
+"handle": "EL_MOUDJAHID",
+"name": "El Moudjahid",
+"country": "DZ",
+"wikidata": "Q28055931"
+},
+{
+"handle": "elhayatonline",
+"name": "El Hayat TV",
+"country": "DZ",
+"wikidata": "Q54859827"
+},
+{
+"handle": "elkhabarlive",
+"name": "El Khabar",
+"country": "DZ",
+"wikidata": "Q1324287"
+},
+{
+"handle": "ennaharonline",
+"name": "Ennahar TV",
+"country": "DZ",
+"wikidata": "Q12233627"
+},
+{
+"handle": "jil_fm",
+"name": "Jil FM",
+"country": "DZ",
+"wikidata": "Q3178676"
+},
+{
+"handle": "lebuteur_foot",
+"name": "El heddaf",
+"country": "DZ",
+"wikidata": "Q1653883"
+},
+{
+"handle": "linatvonline",
+"name": "Lina TV",
+"country": "DZ",
+"wikidata": "Q101411851"
+},
+{
+"handle": "mbc5tv",
+"name": "MBC 5",
+"country": "DZ",
+"wikidata": "Q67577081"
+},
+{
+"handle": "radioalgerie_ar",
+"name": "Alger Chaîne 1",
+"country": "DZ",
+"wikidata": "Q2835679"
+},
+{
+"handle": "4shbab_net",
+"name": "4shbab",
+"country": "EG",
+"wikidata": "Q944617"
+},
+{
+"handle": "927megafm",
+"name": "Mega FM",
+"country": "EG",
+"wikidata": "Q75394918"
+},
+{
+"handle": "agomhuriaonline",
+"name": "Al Gomhuria",
+"country": "EG",
+"wikidata": "Q4116126"
+},
+{
+"handle": "ahraminfoeg",
+"name": "Al-Ahram Hebdo",
+"country": "EG",
+"wikidata": "Q2829199"
+},
+{
+"handle": "akhbarelyom",
+"name": "Akhbar el-Yom",
+"country": "EG",
+"wikidata": "Q4116122"
+},
+{
+"handle": "AlAhlyTV",
+"name": "Al  Ahly TV",
+"country": "EG",
+"wikidata": "Q4702164"
+},
+{
+"handle": "AlAhram",
+"name": "الاهرام",
+"country": "EG",
+"wikidata": "Q286468"
+},
+{
+"handle": "alghadtv",
+"name": "Alghad tv channel",
+"country": "EG",
+"wikidata": "Q16126159"
+},
+{
+"handle": "alhayah2tv",
+"name": "AlHayah 2",
+"country": "EG",
+"wikidata": "Q124661691"
+},
+{
+"handle": "aliqtisadi_eg",
+"name": "Aliqtisadi",
+"country": "EG",
+"wikidata": "Q12238921"
+},
+{
+"handle": "aliqtisadi_ksa",
+"name": "Aliqtisadi",
+"country": "EG",
+"wikidata": "Q12238921"
+},
+{
+"handle": "aliqtisadi_lb",
+"name": "Aliqtisadi",
+"country": "EG",
+"wikidata": "Q12238921"
+},
+{
+"handle": "aliqtisadi_ps",
+"name": "Aliqtisadi",
+"country": "EG",
+"wikidata": "Q12238921"
+},
+{
+"handle": "aliqtisadi_sy",
+"name": "Aliqtisadi",
+"country": "EG",
+"wikidata": "Q12238921"
+},
+{
+"handle": "aliqtisadi_uae",
+"name": "Aliqtisadi",
+"country": "EG",
+"wikidata": "Q12238921"
+},
+{
+"handle": "aliqtisadi_uk",
+"name": "Aliqtisadi",
+"country": "EG",
+"wikidata": "Q12238921"
+},
+{
+"handle": "alkaherawalnas",
+"name": "Al Kahera Wal Nas",
+"country": "EG",
+"wikidata": "Q3546991"
+},
+{
+"handle": "AlMalWeb",
+"name": "Almal News",
+"country": "EG",
+"wikidata": "Q12205263"
+},
+{
+"handle": "AlMasryAlYoum",
+"name": "Al-Masry Al-Youm",
+"country": "EG",
+"wikidata": "Q2829240"
+},
+{
+"handle": "Alqaheranewstv",
+"name": "Al-Qahera News",
+"country": "EG",
+"wikidata": "Q114785261"
+},
+{
+"handle": "alrahmatv",
+"name": "Al Rahma TV",
+"country": "EG",
+"wikidata": "Q12233590"
+},
+{
+"handle": "alwafdportal",
+"name": "Al-Wafd",
+"country": "EG",
+"wikidata": "Q4118565"
+},
+{
+"handle": "AlWathaeqya",
+"name": "AlWathaeqya",
+"country": "EG",
+"wikidata": "Q124310088"
+},
+{
+"handle": "Arab_Press_AGEN",
+"name": "Arab Press Agency",
+"country": "EG",
+"wikidata": "Q115944235"
+},
+{
+"handle": "b4uaflamtv",
+"name": "B4U Aflam",
+"country": "EG",
+"wikidata": "Q130407102"
+},
+{
+"handle": "cbcdrama",
+"name": "CBC Drama",
+"country": "EG",
+"wikidata": "Q28936435"
+},
+{
+"handle": "CBCEgypt",
+"name": "Capital Broadcasting Center",
+"country": "EG",
+"wikidata": "Q3546311"
+},
+{
+"handle": "cbcsofra",
+"name": "CBC Sofra",
+"country": "EG",
+"wikidata": "Q131940906"
+},
+{
+"handle": "channel1eg",
+"name": "Egyptian Channel 1",
+"country": "EG",
+"wikidata": "Q20408245"
+},
+{
+"handle": "CTVEgypt1",
+"name": "CTV",
+"country": "EG",
+"wikidata": "Q847733"
+},
+{
+"handle": "DailyNewsEgypt",
+"name": "Daily News Egypt",
+"country": "EG",
+"wikidata": "Q5209324"
+},
+{
+"handle": "dmctv",
+"name": "DMC",
+"country": "EG",
+"wikidata": "Q30082984"
+},
+{
+"handle": "ElDostorEgypt",
+"name": "Al-Dostor",
+"country": "EG",
+"wikidata": "Q4165433"
+},
+{
+"handle": "ElfagrN",
+"name": "El Fagr",
+"country": "EG",
+"wikidata": "Q2829328"
+},
+{
+"handle": "elnas_tv",
+"name": "Al-Nas TV",
+"country": "EG",
+"wikidata": "Q4165272"
+},
+{
+"handle": "elradio9090",
+"name": "El Radio 9090",
+"country": "EG",
+"wikidata": "Q75389039"
+},
+{
+"handle": "ElwatanNews",
+"name": "El Watan News",
+"country": "EG",
+"wikidata": "Q12205286"
+},
+{
+"handle": "ExclusiveMoives",
+"name": "Exclusive Movies",
+"country": "EG",
+"wikidata": "Q118489623"
+},
+{
+"handle": "Extranewstv",
+"name": "Extra News",
+"country": "EG",
+"wikidata": "Q28936436"
+},
+{
+"handle": "Filgoal",
+"name": "FilGoal",
+"country": "EG",
+"wikidata": "Q5448251"
+},
+{
+"handle": "freetv",
+"name": "Free TV",
+"country": "EG",
+"wikidata": "Q22689032"
+},
+{
+"handle": "HudaTVChannel",
+"name": "Huda TV",
+"country": "EG",
+"wikidata": "Q42332258"
+},
+{
+"handle": "KoraPlusEG",
+"name": "Kora Plus",
+"country": "EG",
+"wikidata": "Q132058274"
+},
+{
+"handle": "Maspero",
+"name": "Egyptian Radio and Television Union",
+"country": "EG",
+"wikidata": "Q959279"
+},
+{
+"handle": "MasperoZaman",
+"name": "Maspero Zaman",
+"country": "EG",
+"wikidata": "Q25453713"
+},
+{
+"handle": "mbcmasr",
+"name": "MBC Masr",
+"country": "EG",
+"wikidata": "Q12182505"
+},
+{
+"handle": "MehwartvChannel",
+"name": "Mehwar TV",
+"country": "EG",
+"wikidata": "Q4117901"
+},
+{
+"handle": "mekameleentv",
+"name": "Mekameleen TV",
+"country": "EG",
+"wikidata": "Q20402974"
+},
+{
+"handle": "mena_arabic",
+"name": "Middle East News Agency",
+"country": "EG",
+"wikidata": "Q2410136"
+},
+{
+"handle": "Nagham105_3",
+"name": "Nagham FM",
+"country": "EG",
+"wikidata": "Q75387200"
+},
+{
+"handle": "NileFM",
+"name": "Nile FM",
+"country": "EG",
+"wikidata": "Q3341868"
+},
+{
+"handle": "nilesport1",
+"name": "Nile Sport",
+"country": "EG",
+"wikidata": "Q25451324"
+},
+{
+"handle": "niletv_93",
+"name": "Nile TV International",
+"country": "EG",
+"wikidata": "Q3341869"
+},
+{
+"handle": "nogoumfm",
+"name": "Nogoum FM",
+"country": "EG",
+"wikidata": "Q3342693"
+},
+{
+"handle": "ONdramaEg",
+"name": "ON Drama",
+"country": "EG",
+"wikidata": "Q133850428"
+},
+{
+"handle": "ONsportFM",
+"name": "ON Sport FM",
+"country": "EG",
+"wikidata": "Q87780198"
+},
+{
+"handle": "ontimesports",
+"name": "ON Sport",
+"country": "EG",
+"wikidata": "Q40377145"
+},
+{
+"handle": "RotanaCinemaKSA",
+"name": "Rotana Cinema",
+"country": "EG",
+"wikidata": "Q12213826"
+},
+{
+"handle": "RotanaCinemaTV",
+"name": "Rotana Cinema",
+"country": "EG",
+"wikidata": "Q12213826"
+},
+{
+"handle": "RotanaDrama_TV",
+"name": "Rotana Drama",
+"country": "EG",
+"wikidata": "Q16126362"
+},
+{
+"handle": "Shorouk_News",
+"name": "Al-Shorouk",
+"country": "EG",
+"wikidata": "Q12205249"
+},
+{
+"handle": "TeNTVEG",
+"name": "TeN TV",
+"country": "EG",
+"wikidata": "Q22689292"
+},
+{
+"handle": "Vetogate",
+"name": "Veto",
+"country": "EG",
+"wikidata": "Q12231503"
+},
+{
+"handle": "youm7",
+"name": "Youm7",
+"country": "EG",
+"wikidata": "Q4119059"
+},
+{
+"handle": "zamaleksctv",
+"name": "Zamalek TV",
+"country": "EG",
+"wikidata": "Q85874357"
+},
+{
+"handle": "zeeaflamtv",
+"name": "Zee Aflam",
+"country": "EG",
+"wikidata": "Q8068390"
+},
+{
+"handle": "Equipe_Media",
+"name": "Équipe Média",
+"country": "EH",
+"wikidata": "Q63439510"
+},
+{
+"handle": "addisstandard",
+"name": "Addis Standard",
+"country": "ET",
+"wikidata": null
+},
+{
+"handle": "artstvworld",
+"name": "ARTS TV",
+"country": "ET",
+"wikidata": "Q60776297"
+},
+{
+"handle": "esattv",
+"name": "ESAT",
+"country": "ET",
+"wikidata": "Q60776304"
+},
+{
+"handle": "fanatelevision",
+"name": "Fana Broadcasting Corporate",
+"country": "ET",
+"wikidata": "Q39074657"
+},
+{
+"handle": "walta_info",
+"name": "Walta TV",
+"country": "ET",
+"wikidata": "Q39060763"
+},
+{
+"handle": "Radio_Africa1",
+"name": "Africa Nº1",
+"country": "GA",
+"wikidata": "Q2125955"
+},
+{
+"handle": "abcnewsgh_",
+"name": "Q125133036",
+"country": "GH",
+"wikidata": "Q125133036"
+},
+{
+"handle": "bftghana",
+"name": "Business and Financial Times",
+"country": "GH",
+"wikidata": "Q59505566"
+},
+{
+"handle": "bryttv",
+"name": "Q104867087",
+"country": "GH",
+"wikidata": "Q104867087"
+},
+{
+"handle": "citi973",
+"name": "Citi FM",
+"country": "GH",
+"wikidata": "Q20854899"
+},
+{
+"handle": "CitiBizNews",
+"name": "Citi Business News",
+"country": "GH",
+"wikidata": "Q96144662"
+},
+{
+"handle": "citinewsroom",
+"name": "Citi Newsroom",
+"country": "GH",
+"wikidata": null
+},
+{
+"handle": "daily_accra",
+"name": "Daily Accra",
+"country": "GH",
+"wikidata": "Q56384197"
+},
+{
+"handle": "dailyguidegh",
+"name": "Daily Guide",
+"country": "GH",
+"wikidata": "Q16248537"
+},
+{
+"handle": "ghanafatv",
+"name": "GFA TV",
+"country": "GH",
+"wikidata": "Q18216814"
+},
+{
+"handle": "ghanalivetwitt",
+"name": "GTV",
+"country": "GH",
+"wikidata": "Q389754"
+},
+{
+"handle": "ghananewsagency",
+"name": "Ghana News Agency",
+"country": "GH",
+"wikidata": "Q5555373"
+},
+{
+"handle": "ghonetv",
+"name": "GH One TV",
+"country": "GH",
+"wikidata": "Q16733539"
+},
+{
+"handle": "ghstandard",
+"name": "The Ghanaian Standard",
+"country": "GH",
+"wikidata": "Q110677522"
+},
+{
+"handle": "graphicgh",
+"name": "Daily Graphic",
+"country": "GH",
+"wikidata": "Q2410669"
+},
+{
+"handle": "joy997fm",
+"name": "Joy FM",
+"country": "GH",
+"wikidata": "Q6297121"
+},
+{
+"handle": "luvfm995",
+"name": "Luv FM",
+"country": "GH",
+"wikidata": "Q6706090"
+},
+{
+"handle": "maxtvgh",
+"name": "Max TV",
+"country": "GH",
+"wikidata": "Q125019897"
+},
+{
+"handle": "metrotvgh",
+"name": "Metro TV",
+"country": "GH",
+"wikidata": "Q6824724"
+},
+{
+"handle": "mtaghanastudios",
+"name": "MTA Ghana",
+"country": "GH",
+"wikidata": "Q112232552"
+},
+{
+"handle": "MyJoyOnline",
+"name": "MyJoyOnline",
+"country": "GH",
+"wikidata": null
+},
+{
+"handle": "net2tv",
+"name": "NET 2 Television",
+"country": "GH",
+"wikidata": "Q16733924"
+},
+{
+"handle": "PulseGhana",
+"name": "Pulse Ghana",
+"country": "GH",
+"wikidata": "Q102146997"
+},
+{
+"handle": "radiogold905fm",
+"name": "Radio Gold",
+"country": "GH",
+"wikidata": "Q28732582"
+},
+{
+"handle": "thegbcghana",
+"name": "Ghana Broadcasting Corporation",
+"country": "GH",
+"wikidata": "Q3104763"
+},
+{
+"handle": "thestatesmangh",
+"name": "The Statesman Newspaper",
+"country": "GH",
+"wikidata": "Q30688745"
+},
+{
+"handle": "tvafricagh",
+"name": "TV Africa",
+"country": "GH",
+"wikidata": "Q7672292"
+},
+{
+"handle": "viasat1ghana",
+"name": "Viasat 1",
+"country": "GH",
+"wikidata": "Q7924518"
+},
+{
+"handle": "zonethree6",
+"name": "Zone three 6",
+"country": "GH",
+"wikidata": "Q104858386"
+},
+{
+"handle": "MTAGambia",
+"name": "MTA Gambia",
+"country": "GM",
+"wikidata": "Q112774448"
+},
+{
+"handle": "Africaguinee",
+"name": "Africaguinee",
+"country": "GN",
+"wikidata": "Q136719999"
+},
+{
+"handle": "mediaguinee",
+"name": "Mediaguinee",
+"country": "GN",
+"wikidata": "Q98831632"
+},
+{
+"handle": "VisionGuinee",
+"name": "Vision Guinee",
+"country": "GN",
+"wikidata": "Q136719974"
+},
+{
+"handle": "diariorombe",
+"name": "Diario Rombe",
+"country": "GQ",
+"wikidata": "Q110619939"
+},
+{
+"handle": "BD_Africa",
+"name": "Business Daily Africa",
+"country": "KE",
+"wikidata": null
+},
+{
+"handle": "capitalfmkenya",
+"name": "98.4 Capital FM",
+"country": "KE",
+"wikidata": "Q4646193"
+},
+{
+"handle": "citizentvkenya",
+"name": "Citizen TV",
+"country": "KE",
+"wikidata": null
+},
+{
+"handle": "DailyNation",
+"name": "Daily Nation",
+"country": "KE",
+"wikidata": "Q1768677"
+},
+{
+"handle": "HtvAfrica",
+"name": "Africa Health TV",
+"country": "KE",
+"wikidata": "Q131273612"
+},
+{
+"handle": "K24Tv",
+"name": "K24",
+"country": "KE",
+"wikidata": "Q30667942"
+},
+{
+"handle": "KBCChannel1",
+"name": "KBC Channel 1",
+"country": "KE",
+"wikidata": null
+},
+{
+"handle": "Kenyans",
+"name": "Kenyans.co.ke",
+"country": "KE",
+"wikidata": null
+},
+{
+"handle": "KTNNewsKE",
+"name": "KTN News",
+"country": "KE",
+"wikidata": null
+},
+{
+"handle": "NationAfrica",
+"name": "Nation Africa",
+"country": "KE",
+"wikidata": null
+},
+{
+"handle": "NationBreaking",
+"name": "Daily Nation",
+"country": "KE",
+"wikidata": "Q1768677"
+},
+{
+"handle": "nationfmke",
+"name": "Nation FM",
+"country": "KE",
+"wikidata": "Q5331123"
+},
+{
+"handle": "newhumanitarian",
+"name": "The New Humanitarian",
+"country": "KE",
+"wikidata": "Q1665444"
+},
+{
+"handle": "ntvkenya",
+"name": "NTV",
+"country": "KE",
+"wikidata": "Q6955529"
+},
+{
+"handle": "NTVnewsroom",
+"name": "NTV",
+"country": "KE",
+"wikidata": "Q6955529"
+},
+{
+"handle": "NTVSasa",
+"name": "NTV",
+"country": "KE",
+"wikidata": "Q6955529"
+},
+{
+"handle": "pamojafmradio",
+"name": "Pamoja FM",
+"country": "KE",
+"wikidata": "Q16937029"
+},
+{
+"handle": "pulselivekenya",
+"name": "Pulse Kenya",
+"country": "KE",
+"wikidata": "Q102138942"
+},
+{
+"handle": "StandardKenya",
+"name": "The Standard",
+"country": "KE",
+"wikidata": "Q7766218"
+},
+{
+"handle": "standardmediake",
+"name": "The Standard",
+"country": "KE",
+"wikidata": "Q7766218"
+},
+{
+"handle": "swtodaylive",
+"name": "Swahili Today",
+"country": "KE",
+"wikidata": "Q139913876"
+},
+{
+"handle": "TheEastAfrican",
+"name": "The EastAfrican",
+"country": "KE",
+"wikidata": null
+},
+{
+"handle": "TheStarKenya",
+"name": "The Star Kenya",
+"country": "KE",
+"wikidata": null
+},
+{
+"handle": "alwatwancomores",
+"name": "Al-Watwan",
+"country": "KM",
+"wikidata": "Q12205284"
+},
+{
+"handle": "lesothotribune_",
+"name": "Lesotho Tribune",
+"country": "LS",
+"wikidata": "Q142099314"
+},
+{
+"handle": "218tv",
+"name": "218TV",
+"country": "LY",
+"wikidata": "Q25313262"
+},
+{
+"handle": "alrasmiach",
+"name": "Libya Alrasmia Channel",
+"country": "LY",
+"wikidata": "Q109562294"
+},
+{
+"handle": "alwataniyaly",
+"name": "Alwatania TV",
+"country": "LY",
+"wikidata": "Q113018376"
+},
+{
+"handle": "libyaalahrarar",
+"name": "Libya Al Ahrar TV",
+"country": "LY",
+"wikidata": "Q1583048"
+},
+{
+"handle": "libyaherald",
+"name": "Libya Herald",
+"country": "LY",
+"wikidata": "Q6542817"
+},
+{
+"handle": "libyaschannel",
+"name": "Libya's Channel",
+"country": "LY",
+"wikidata": "Q45026231"
+},
+{
+"handle": "libyasportstv",
+"name": "ليبيا الرياضية",
+"country": "LY",
+"wikidata": "Q12237747"
+},
+{
+"handle": "lpc_ly",
+"name": "Libya Panorama Channel",
+"country": "LY",
+"wikidata": "Q98637544"
+},
+{
+"handle": "assabah_ma",
+"name": "Assabah",
+"country": "MA",
+"wikidata": "Q4808310"
+},
+{
+"handle": "aswatofficiel",
+"name": "Radio Aswat",
+"country": "MA",
+"wikidata": "Q2868676"
+},
+{
+"handle": "aujourdhuima",
+"name": "Aujourd'hui Le Maroc",
+"country": "MA",
+"wikidata": "Q2871743"
+},
+{
+"handle": "hespress",
+"name": "Hespress",
+"country": "MA",
+"wikidata": "Q12249940"
+},
+{
+"handle": "hitradioma",
+"name": "Hit Radio",
+"country": "MA",
+"wikidata": "Q3138587"
+},
+{
+"handle": "InfoSportsNet",
+"name": "InfoSports",
+"country": "MA",
+"wikidata": "Q141752512"
+},
+{
+"handle": "journallavieeco",
+"name": "La Vie Éco",
+"country": "MA",
+"wikidata": "Q3213733"
+},
+{
+"handle": "lanouvellet",
+"name": "La Nouvelle Tribune",
+"country": "MA",
+"wikidata": "Q3211148"
+},
+{
+"handle": "m24tv4",
+"name": "M24 TV",
+"country": "MA",
+"wikidata": "Q110741266"
+},
+{
+"handle": "MagnaBureau",
+"name": "Magna Bureau",
+"country": "MA",
+"wikidata": "Q141817186"
+},
+{
+"handle": "map_information",
+"name": "Maghreb Arabe Presse",
+"country": "MA",
+"wikidata": "Q2401659"
+},
+{
+"handle": "Medi1TV",
+"name": "Medi 1 TV",
+"country": "MA",
+"wikidata": "Q3303949"
+},
+{
+"handle": "medradiooff",
+"name": "Med Radio",
+"country": "MA",
+"wikidata": "Q25451081"
+},
+{
+"handle": "radio2m",
+"name": "Radio 2M",
+"country": "MA",
+"wikidata": "Q3416543"
+},
+{
+"handle": "radiomarsma",
+"name": "Radio Mars",
+"country": "MA",
+"wikidata": "Q3416731"
+},
+{
+"handle": "radiomedinafm",
+"name": "Medina FM",
+"country": "MA",
+"wikidata": "Q3304022"
+},
+{
+"handle": "rimradio1",
+"name": "RIM Radio",
+"country": "MA",
+"wikidata": "Q125031178"
+},
+{
+"handle": "SoussActualites",
+"name": "Souss Actualités",
+"country": "MA",
+"wikidata": "Q141807114"
+},
+{
+"handle": "m7television",
+"name": "M7 Télévision",
+"country": "ML",
+"wikidata": "Q111381697"
+},
+{
+"handle": "elmedinatv",
+"name": "El Medina TV",
+"country": "MR",
+"wikidata": "Q133554566"
+},
+{
+"handle": "capitalfmmw",
+"name": "Capital Radio Malawi",
+"country": "MW",
+"wikidata": "Q5035643"
+},
+{
+"handle": "mwnewsagency",
+"name": "Malawi News Agency",
+"country": "MW",
+"wikidata": "Q6741466"
+},
+{
+"handle": "zodiakonline",
+"name": "Zodiak Broadcasting Station",
+"country": "MW",
+"wikidata": "Q8073238"
+},
+{
+"handle": "k7radio",
+"name": "Kanaal 7/Channel 7",
+"country": "NA",
+"wikidata": "Q6360145"
+},
+{
+"handle": "thenamibian",
+"name": "The Namibian",
+"country": "NA",
+"wikidata": "Q493500"
+},
+{
+"handle": "917RadioPH",
+"name": "91.7 Wave FM Port Harcourt",
+"country": "NG",
+"wikidata": "Q17988971"
+},
+{
+"handle": "917wavefm",
+"name": "91.7 Wave FM Port Harcourt",
+"country": "NG",
+"wikidata": "Q17988971"
+},
+{
+"handle": "937RhythmFm",
+"name": "Rhythm93.7 FM Lagos Nigeria",
+"country": "NG",
+"wikidata": "Q130753584"
+},
+{
+"handle": "absradiotv",
+"name": "ABS AWKA 88.5",
+"country": "NG",
+"wikidata": "Q131108787"
+},
+{
+"handle": "acbntvonline",
+"name": "ACBN TV",
+"country": "NG",
+"wikidata": "Q131226689"
+},
+{
+"handle": "ACNNTV",
+"name": "ACNN TV",
+"country": "NG",
+"wikidata": "Q131272377"
+},
+{
+"handle": "alminhajtvc",
+"name": "Alminhaj TV",
+"country": "NG",
+"wikidata": "Q131273710"
+},
+{
+"handle": "AminciRadio",
+"name": "Aminci Radio",
+"country": "NG",
+"wikidata": "Q131141247"
+},
+{
+"handle": "authorityngr",
+"name": "The Authority (newspaper)",
+"country": "NG",
+"wikidata": "Q23931913"
+},
+{
+"handle": "Blaze915FM",
+"name": "Blaze 91.5FM",
+"country": "NG",
+"wikidata": "Q110941029"
+},
+{
+"handle": "blueprint_ng",
+"name": "Blueprint Newspaper",
+"country": "NG",
+"wikidata": "Q4930412"
+},
+{
+"handle": "brightradiotv",
+"name": "Bright Radio TV",
+"country": "NG",
+"wikidata": "Q131274167"
+},
+{
+"handle": "brilafm889",
+"name": "Brila FM",
+"country": "NG",
+"wikidata": "Q21908935"
+},
+{
+"handle": "businessdayng",
+"name": "Business Day",
+"country": "NG",
+"wikidata": "Q16733394"
+},
+{
+"handle": "channelstv",
+"name": "Channels Television",
+"country": "NG",
+"wikidata": null
+},
+{
+"handle": "ChristMercyLand",
+"name": "Mercy TV Plus",
+"country": "NG",
+"wikidata": "Q131375717"
+},
+{
+"handle": "classicfm973",
+"name": "CLASSIC FM 97.3",
+"country": "NG",
+"wikidata": "Q130753686"
+},
+{
+"handle": "coretvnewsng",
+"name": "Core TV News",
+"country": "NG",
+"wikidata": "Q131283422"
+},
+{
+"handle": "crbconline_",
+"name": "CRBC TV",
+"country": "NG",
+"wikidata": "Q131283495"
+},
+{
+"handle": "daily_trust",
+"name": "Media Trust",
+"country": "NG",
+"wikidata": "Q6805557"
+},
+{
+"handle": "DailyPostNGR",
+"name": "Daily Post",
+"country": "NG",
+"wikidata": "Q24196073"
+},
+{
+"handle": "daylightng",
+"name": "Daylight Nigeria",
+"country": "NG",
+"wikidata": "Q24911630"
+},
+{
+"handle": "divinehandofgod",
+"name": "Divine Hand TV",
+"country": "NG",
+"wikidata": "Q131290616"
+},
+{
+"handle": "dovetv",
+"name": "Dove TV",
+"country": "NG",
+"wikidata": "Q99519020"
+},
+{
+"handle": "Drchrisokafor",
+"name": "Liberation TV",
+"country": "NG",
+"wikidata": "Q131339963"
+},
+{
+"handle": "ECWATelevision",
+"name": "ECWA TV",
+"country": "NG",
+"wikidata": "Q131290660"
+},
+{
+"handle": "expressngr",
+"name": "Entertainment Express Nigeria",
+"country": "NG",
+"wikidata": "Q18353684"
+},
+{
+"handle": "ExpressRadio_fm",
+"name": "Express Radio FM Kano",
+"country": "NG",
+"wikidata": "Q131141604"
+},
+{
+"handle": "foursquarenigr",
+"name": "Foursquare TV",
+"country": "NG",
+"wikidata": "Q131290706"
+},
+{
+"handle": "fulllife4life",
+"name": "Full Life TV",
+"country": "NG",
+"wikidata": "Q131302255"
+},
+{
+"handle": "galaxytv",
+"name": "Galaxy Television",
+"country": "NG",
+"wikidata": "Q5518144"
+},
+{
+"handle": "GCRadio899fm",
+"name": "Garden City Radio 89.9",
+"country": "NG",
+"wikidata": "Q18161335"
+},
+{
+"handle": "gloriousvisiont",
+"name": "Glorious Vision TV",
+"country": "NG",
+"wikidata": "Q131302284"
+},
+{
+"handle": "GuardianNigeria",
+"name": "The Guardian",
+"country": "NG",
+"wikidata": "Q7738431"
+},
+{
+"handle": "hallmarkfriends",
+"name": "Business Hallmark",
+"country": "NG",
+"wikidata": "Q5001728"
+},
+{
+"handle": "hiimpacttv",
+"name": "Hi-Impact TV",
+"country": "NG",
+"wikidata": "Q131302320"
+},
+{
+"handle": "HipTV",
+"name": "HipTV",
+"country": "NG",
+"wikidata": "Q22237630"
+},
+{
+"handle": "ifm923",
+"name": "Inspiration FM Lagos",
+"country": "NG",
+"wikidata": "Q111169433"
+},
+{
+"handle": "IndependentNGR",
+"name": "Independent Nigeria",
+"country": "NG",
+"wikidata": "Q7728661"
+},
+{
+"handle": "infohubfacts",
+"name": "Infohubfacts",
+"country": "NG",
+"wikidata": "Q141788598"
+},
+{
+"handle": "kemifilaniblog",
+"name": "Kemi Filani News",
+"country": "NG",
+"wikidata": "Q115224044"
+},
+{
+"handle": "lagelufm967",
+"name": "Lagelu FM",
+"country": "NG",
+"wikidata": "Q131108826"
+},
+{
+"handle": "libertytvnews",
+"name": "Liberty Radio 91.7 FM",
+"country": "NG",
+"wikidata": "Q131140266"
+},
+{
+"handle": "manara_tv",
+"name": "Manara TV",
+"country": "NG",
+"wikidata": "Q131375684"
+},
+{
+"handle": "max1023fm",
+"name": "MAX 102.3 FM",
+"country": "NG",
+"wikidata": "Q131141894"
+},
+{
+"handle": "metro977fm",
+"name": "Radio Station",
+"country": "NG",
+"wikidata": "Q113530696"
+},
+{
+"handle": "mfmtelevision1",
+"name": "MFM TV",
+"country": "NG",
+"wikidata": "Q131375815"
+},
+{
+"handle": "MiTVLagos",
+"name": "MiTV",
+"country": "NG",
+"wikidata": "Q131376063"
+},
+{
+"handle": "MobilePunch",
+"name": "The Punch",
+"country": "NG",
+"wikidata": "Q7758737"
+},
+{
+"handle": "muslimnews_NG",
+"name": "Muslim News Nigeria",
+"country": "NG",
+"wikidata": "Q84816547"
+},
+{
+"handle": "my234radio",
+"name": "234Radio",
+"country": "NG",
+"wikidata": "Q130728977"
+},
+{
+"handle": "Naija102FM",
+"name": "102.7 NAIJA FM",
+"country": "NG",
+"wikidata": "Q130753633"
+},
+{
+"handle": "Naija927fm",
+"name": "Naija 92.7FM",
+"country": "NG",
+"wikidata": "Q110956143"
+},
+{
+"handle": "nationalmirror",
+"name": "National Mirror",
+"country": "NG",
+"wikidata": "Q16259432"
+},
+{
+"handle": "NewsCentralTV",
+"name": "News Central TV",
+"country": "NG",
+"wikidata": "Q130335677"
+},
+{
+"handle": "newtelegraph1",
+"name": "New Telegraph",
+"country": "NG",
+"wikidata": "Q17109191"
+},
+{
+"handle": "nigerianobserve",
+"name": "The Nigerian Observer",
+"country": "NG",
+"wikidata": "Q7033001"
+},
+{
+"handle": "nigerianradios",
+"name": "Metro 97.7 FM",
+"country": "NG",
+"wikidata": "Q130736623"
+},
+{
+"handle": "nigeriantribune",
+"name": "Nigerian Tribune",
+"country": "NG",
+"wikidata": "Q7033024"
+},
+{
+"handle": "nigimmigration",
+"name": "Nigeria Immigration Service TV",
+"country": "NG",
+"wikidata": "Q131377893"
+},
+{
+"handle": "ntanewsnow",
+"name": "Nigerian Television Authority",
+"country": "NG",
+"wikidata": "Q3341382"
+},
+{
+"handle": "ogene983fm",
+"name": "Ogene 98.3FM",
+"country": "NG",
+"wikidata": "Q110949475"
+},
+{
+"handle": "oguntv",
+"name": "Ogun State Television",
+"country": "NG",
+"wikidata": "Q22026488"
+},
+{
+"handle": "ontv_nigeria",
+"name": "ONTV Nigeria",
+"country": "NG",
+"wikidata": "Q24914057"
+},
+{
+"handle": "opm_doctorjesus",
+"name": "OPM TV",
+"country": "NG",
+"wikidata": "Q131377964"
+},
+{
+"handle": "ourroottv",
+"name": "Our Root TV",
+"country": "NG",
+"wikidata": "Q131378001"
+},
+{
+"handle": "piaobaseki",
+"name": "More Grace TV",
+"country": "NG",
+"wikidata": "Q131377782"
+},
+{
+"handle": "Planetradio101",
+"name": "Planet 101.1 FM",
+"country": "NG",
+"wikidata": "Q130753596"
+},
+{
+"handle": "plustvafrica",
+"name": "Plus TV Africa",
+"country": "NG",
+"wikidata": "Q65046775"
+},
+{
+"handle": "pmlonline",
+"name": "Peoples Daily",
+"country": "NG",
+"wikidata": "Q7166054"
+},
+{
+"handle": "politicsngr",
+"name": "Politics Nigeria",
+"country": "NG",
+"wikidata": "Q55630186"
+},
+{
+"handle": "PremiumTimesng",
+"name": "Premium Times",
+"country": "NG",
+"wikidata": "Q16943304"
+},
+{
+"handle": "prime9ja",
+"name": "Prime 9ja Online",
+"country": "NG",
+"wikidata": "Q114267317"
+},
+{
+"handle": "PulseNigeria247",
+"name": "Pulse Nigeria",
+"country": "NG",
+"wikidata": "Q102146283"
+},
+{
+"handle": "PurityFmAwka",
+"name": "Purity FM 102.5",
+"country": "NG",
+"wikidata": "Q109536397"
+},
+{
+"handle": "radiobiafralive",
+"name": "Radio Biafra",
+"country": "NG",
+"wikidata": "Q20893946"
+},
+{
+"handle": "radiouniport1",
+"name": "Uniport 88.5FM",
+"country": "NG",
+"wikidata": "Q110957007"
+},
+{
+"handle": "rahmaradio",
+"name": "Rahma Radio 97.3",
+"country": "NG",
+"wikidata": "Q131141681"
+},
+{
+"handle": "Rhythm937",
+"name": "Rhythm 93.7 FM Port Harcourt",
+"country": "NG",
+"wikidata": "Q18390265"
+},
+{
+"handle": "RipplesNG",
+"name": "Ripples Nigeria",
+"country": "NG",
+"wikidata": "Q57614340"
+},
+{
+"handle": "saharareporters",
+"name": "Sahara Reporters",
+"country": "NG",
+"wikidata": "Q7399506"
+},
+{
+"handle": "sapientia953fm",
+"name": "Radio Sapientia 95.3 FM",
+"country": "NG",
+"wikidata": "Q135116859"
+},
+{
+"handle": "silverbirdtv",
+"name": "Silverbird TV",
+"country": "NG",
+"wikidata": "Q87068344"
+},
+{
+"handle": "Soundcity985FM",
+"name": "Soundcity 98.5 Lagos",
+"country": "NG",
+"wikidata": "Q130753711"
+},
+{
+"handle": "soundcitytv",
+"name": "Soundcity TV",
+"country": "NG",
+"wikidata": "Q16976332"
+},
+{
+"handle": "SplashFM1055",
+"name": "Splash Fm Ibadan",
+"country": "NG",
+"wikidata": "Q18169406"
+},
+{
+"handle": "televistatv",
+"name": "Televista TV",
+"country": "NG",
+"wikidata": "Q23680007"
+},
+{
+"handle": "Tellng",
+"name": "Tell Magazine",
+"country": "NG",
+"wikidata": "Q7697428"
+},
+{
+"handle": "TheBeat97ABJ",
+"name": "The Beat 97.9 FM",
+"country": "NG",
+"wikidata": "Q110953606"
+},
+{
+"handle": "thebeat999fm",
+"name": "The Beat 99.9 FM",
+"country": "NG",
+"wikidata": "Q17109365"
+},
+{
+"handle": "thecableng",
+"name": "TheCable",
+"country": "NG",
+"wikidata": "Q48803445"
+},
+{
+"handle": "TheNationNews",
+"name": "The Nation",
+"country": "NG",
+"wikidata": "Q7753130"
+},
+{
+"handle": "ThePointNg",
+"name": "The Point",
+"country": "NG",
+"wikidata": "Q115223617"
+},
+{
+"handle": "thesunnigeria",
+"name": "The Sun",
+"country": "NG",
+"wikidata": "Q7767316"
+},
+{
+"handle": "thetrusttv",
+"name": "Trust TV",
+"country": "NG",
+"wikidata": "Q109578701"
+},
+{
+"handle": "THEWILLNG",
+"name": "The Will",
+"country": "NG",
+"wikidata": "Q107547953"
+},
+{
+"handle": "thinkersnews",
+"name": "Thinkers Newspaper",
+"country": "NG",
+"wikidata": "Q22350740"
+},
+{
+"handle": "thisdaylive",
+"name": "This Day",
+"country": "NG",
+"wikidata": "Q527612"
+},
+{
+"handle": "tidenewspaper",
+"name": "The Tide",
+"country": "NG",
+"wikidata": "Q17109416"
+},
+{
+"handle": "tlccrmofficial",
+"name": "Chosen TV",
+"country": "NG",
+"wikidata": "Q131274225"
+},
+{
+"handle": "Tmynewspapers",
+"name": "TMY NEWS",
+"country": "NG",
+"wikidata": "Q141665747"
+},
+{
+"handle": "todayfm951",
+"name": "Today FM 95.1 PH",
+"country": "NG",
+"wikidata": "Q130736781"
+},
+{
+"handle": "todayng",
+"name": "TODAY",
+"country": "NG",
+"wikidata": "Q103658360"
+},
+{
+"handle": "tvcnewsng",
+"name": "TVC News",
+"country": "NG",
+"wikidata": "Q28401298"
+},
+{
+"handle": "Urban96FM",
+"name": "Urban96 Radio Network",
+"country": "NG",
+"wikidata": "Q23022855"
+},
+{
+"handle": "vanguardngrnews",
+"name": "Vanguard (Nigeria)",
+"country": "NG",
+"wikidata": "Q7914812"
+},
+{
+"handle": "vibesFM973",
+"name": "Vibes 97.3 FM Benin",
+"country": "NG",
+"wikidata": "Q130737007"
+},
+{
+"handle": "voiceofnigeria",
+"name": "Voice of Nigeria",
+"country": "NG",
+"wikidata": "Q3562146"
+},
+{
+"handle": "wap_tv",
+"name": "Wap TV",
+"country": "NG",
+"wikidata": "Q134302275"
+},
+{
+"handle": "wish995fmph",
+"name": "Wish 99.5FM Port Harcourt",
+"country": "NG",
+"wikidata": "Q110956674"
+},
+{
+"handle": "IGIHE",
+"name": "Igihe",
+"country": "RW",
+"wikidata": "Q135034584"
+},
+{
+"handle": "Imvaho_Nshya",
+"name": "Imvaho Nshya",
+"country": "RW",
+"wikidata": "Q135034746"
+},
+{
+"handle": "Inyarwandacom",
+"name": "Inyarwanda",
+"country": "RW",
+"wikidata": "Q135034844"
+},
+{
+"handle": "kigalitoday",
+"name": "Kigali Today",
+"country": "RW",
+"wikidata": "Q135034643"
+},
+{
+"handle": "ktpressrwanda",
+"name": "KT Press",
+"country": "RW",
+"wikidata": "Q135034929"
+},
+{
+"handle": "NewTimesRwanda",
+"name": "The New Times",
+"country": "RW",
+"wikidata": "Q3057375"
+},
+{
+"handle": "rbarwanda",
+"name": "Rwanda Broadcasting Agency",
+"country": "RW",
+"wikidata": "Q118368565"
+},
+{
+"handle": "taarifarwanda",
+"name": "Taarifa",
+"country": "RW",
+"wikidata": "Q135034771"
+},
+{
+"handle": "TimesSportRW",
+"name": "The New Times",
+"country": "RW",
+"wikidata": "Q3057375"
+},
+{
+"handle": "Umuryangonews",
+"name": "Umuryango",
+"country": "RW",
+"wikidata": "Q135034789"
+},
+{
+"handle": "Umuseke",
+"name": "Umuseke",
+"country": "RW",
+"wikidata": "Q135034731"
+},
+{
+"handle": "Radiodabanga",
+"name": "Radio Dabanga",
+"country": "SD",
+"wikidata": "Q2652871"
+},
+{
+"handle": "sudania24tv",
+"name": "Sudania 24 TV",
+"country": "SD",
+"wikidata": "Q104906301"
+},
+{
+"handle": "taybasd",
+"name": "Tayba TV",
+"country": "SD",
+"wikidata": "Q135944856"
+},
+{
+"handle": "apa_news",
+"name": "African Press Agency",
+"country": "SN",
+"wikidata": "Q105977461"
+},
+{
+"handle": "aps_officiel",
+"name": "Agence de presse sénégalaise",
+"country": "SN",
+"wikidata": "Q18708932"
+},
+{
+"handle": "GFMofficiel",
+"name": "Télé Futurs Médias",
+"country": "SN",
+"wikidata": "Q30743998"
+},
+{
+"handle": "PulseSenegal",
+"name": "Pulse Senegal",
+"country": "SN",
+"wikidata": "Q105269594"
+},
+{
+"handle": "SONNALIVE",
+"name": "Somali National News Agency",
+"country": "SO",
+"wikidata": "Q120488784"
+},
+{
+"handle": "EyeRadioJuba",
+"name": "Eye Radio",
+"country": "SS",
+"wikidata": "Q124175369"
+},
+{
+"handle": "swaziobserver",
+"name": "Swazi Observer",
+"country": "SZ",
+"wikidata": "Q24329410"
+},
+{
+"handle": "mrtvtchad",
+"name": "Manara Radio Télévision",
+"country": "TD",
+"wikidata": "Q134351544"
+},
+{
+"handle": "tchadinfos",
+"name": "Tchadinfos",
+"country": "TD",
+"wikidata": "Q134369818"
+},
+{
+"handle": "atoptg",
+"name": "Togolese Press Agency",
+"country": "TG",
+"wikidata": "Q16525428"
+},
+{
+"handle": "ForumSemaine",
+"name": "Forum de la Semaine",
+"country": "TG",
+"wikidata": "Q125935617"
+},
+{
+"handle": "geekotaku_off",
+"name": "Geek Otaku",
+"country": "TG",
+"wikidata": "Q142262395"
+},
+{
+"handle": "lalternative_of",
+"name": "L'Alternative",
+"country": "TG",
+"wikidata": "Q118524810"
+},
+{
+"handle": "AttessiaTv",
+"name": "Attessia TV",
+"country": "TN",
+"wikidata": "Q20725739"
+},
+{
+"handle": "Jawhara_FM",
+"name": "Jawhara FM",
+"country": "TN",
+"wikidata": "Q2403303"
+},
+{
+"handle": "LaPresseTunisie",
+"name": "La Presse de Tunisie",
+"country": "TN",
+"wikidata": "Q375527"
+},
+{
+"handle": "Legal_Agenda",
+"name": "Legal Agenda",
+"country": "TN",
+"wikidata": "Q97059619"
+},
+{
+"handle": "Nessmatv",
+"name": "Nessma El Jadida",
+"country": "TN",
+"wikidata": "Q979854"
+},
+{
+"handle": "radioexpressfm",
+"name": "Express FM",
+"country": "TN",
+"wikidata": "Q3062277"
+},
+{
+"handle": "RadioMosaiqueFM",
+"name": "Mosaïque FM",
+"country": "TN",
+"wikidata": "Q3182024"
+},
+{
+"handle": "RadioShemsFm",
+"name": "Shems FM",
+"country": "TN",
+"wikidata": "Q3481861"
+},
+{
+"handle": "RadioUlysseFM",
+"name": "Ulysse FM",
+"country": "TN",
+"wikidata": "Q29415199"
+},
+{
+"handle": "Tunivisions",
+"name": "Tunivisions",
+"country": "TN",
+"wikidata": "Q3542116"
+},
+{
+"handle": "TUNumerique",
+"name": "Tunisie Numerique",
+"country": "TN",
+"wikidata": "Q140519314"
+},
+{
+"handle": "Watania_Tunisia",
+"name": "Télévision Tunisienne 1",
+"country": "TN",
+"wikidata": "Q1632763"
+},
+{
+"handle": "hopechanneltz",
+"name": "Hope Channel Tanzania",
+"country": "TZ",
+"wikidata": "Q115209378"
+},
+{
+"handle": "itvtanzania",
+"name": "Independent Television",
+"country": "TZ",
+"wikidata": "Q124391607"
+},
+{
+"handle": "startvhabari1",
+"name": "Star TV",
+"country": "TZ",
+"wikidata": "Q7600925"
+},
+{
+"handle": "tv1tanzania",
+"name": "TV1 (Tanzania)",
+"country": "TZ",
+"wikidata": "Q31891023"
+},
+{
+"handle": "tzsafarichannel",
+"name": "Tanzania Safari Channel",
+"country": "TZ",
+"wikidata": "Q115209426"
+},
+{
+"handle": "busiweek",
+"name": "East African Business Week",
+"country": "UG",
+"wikidata": "Q15917578"
+},
+{
+"handle": "DailyMonitor",
+"name": "Daily Monitor",
+"country": "UG",
+"wikidata": null
+},
+{
+"handle": "nbstv",
+"name": "NBS TV",
+"country": "UG",
+"wikidata": "Q55711376"
+},
+{
+"handle": "newvisionwire",
+"name": "New Vision",
+"country": "UG",
+"wikidata": "Q520214"
+},
+{
+"handle": "observerug",
+"name": "The Observer",
+"country": "UG",
+"wikidata": "Q17069105"
+},
+{
+"handle": "recordfm977",
+"name": "97.7 Record FM",
+"country": "UG",
+"wikidata": "Q88358871"
+},
+{
+"handle": "ubctvuganda",
+"name": "Uganda Broadcasting Corporation",
+"country": "UG",
+"wikidata": "Q7877581"
+},
+{
+"handle": "ugandatalks",
+"name": "The Independent magazine",
+"country": "UG",
+"wikidata": "Q17070912"
+},
+{
+"handle": "5FM",
+"name": "5FM",
+"country": "ZA",
+"wikidata": "Q3643144"
+},
+{
+"handle": "africanpilot",
+"name": "African Pilot",
+"country": "ZA",
+"wikidata": "Q4689882"
+},
+{
+"handle": "afrikaansetv",
+"name": "ASTV",
+"country": "ZA",
+"wikidata": "Q4654406"
+},
+{
+"handle": "afrinewsagency",
+"name": "African News Agency",
+"country": "ZA",
+"wikidata": "Q22906225"
+},
+{
+"handle": "AlgoaFM",
+"name": "Algoa FM",
+"country": "ZA",
+"wikidata": "Q4724277"
+},
+{
+"handle": "bushradio",
+"name": "Bush Radio",
+"country": "ZA",
+"wikidata": "Q779535"
+},
+{
+"handle": "capetimessa",
+"name": "Cape Times",
+"country": "ZA",
+"wikidata": "Q2937255"
+},
+{
+"handle": "chaifm",
+"name": "Chai FM",
+"country": "ZA",
+"wikidata": "Q5067738"
+},
+{
+"handle": "channelotv",
+"name": "Channel O",
+"country": "ZA",
+"wikidata": "Q5072430"
+},
+{
+"handle": "City_Press",
+"name": "City Press",
+"country": "ZA",
+"wikidata": "Q1093990"
+},
+{
+"handle": "classicfm1027",
+"name": "Classic FM",
+"country": "ZA",
+"wikidata": "Q5128149"
+},
+{
+"handle": "cnbcafrica",
+"name": "CNBC Africa",
+"country": "ZA",
+"wikidata": "Q4259574"
+},
+{
+"handle": "connect_africa",
+"name": "Connecting Africa",
+"country": "ZA",
+"wikidata": "Q135641052"
+},
+{
+"handle": "dailymaverick",
+"name": "Daily Maverick",
+"country": "ZA",
+"wikidata": "Q6794160"
+},
+{
+"handle": "dailysunsa",
+"name": "Daily Sun",
+"country": "ZA",
+"wikidata": "Q5209375"
+},
+{
+"handle": "dailyvoicesa",
+"name": "Daily Voice",
+"country": "ZA",
+"wikidata": "Q5209386"
+},
+{
+"handle": "DrumMagazine",
+"name": "Drum",
+"country": "ZA",
+"wikidata": "Q1135670"
+},
+{
+"handle": "EBNewsDaily",
+"name": "EBNewsDaily",
+"country": "ZA",
+"wikidata": "Q113674619"
+},
+{
+"handle": "eNCA",
+"name": "eNCA",
+"country": "ZA",
+"wikidata": null
+},
+{
+"handle": "etoonzsa",
+"name": "EToonz",
+"country": "ZA",
+"wikidata": "Q65079784"
+},
+{
+"handle": "etv",
+"name": "e.tv",
+"country": "ZA",
+"wikidata": "Q5322327"
+},
+{
+"handle": "fin24",
+"name": "Fin24",
+"country": "ZA",
+"wikidata": "Q113629927"
+},
+{
+"handle": "financialmail",
+"name": "Financial Mail",
+"country": "ZA",
+"wikidata": "Q1416190"
+},
+{
+"handle": "finweek",
+"name": "Finweek",
+"country": "ZA",
+"wikidata": "Q5451001"
+},
+{
+"handle": "gagasifm",
+"name": "Gagasi 99.5 FM",
+"country": "ZA",
+"wikidata": "Q5516820"
+},
+{
+"handle": "GlowTVza",
+"name": "Glow TV",
+"country": "ZA",
+"wikidata": "Q107359928"
+},
+{
+"handle": "goodhopefm",
+"name": "Good Hope FM",
+"country": "ZA",
+"wikidata": "Q5582664"
+},
+{
+"handle": "Heart1049FM",
+"name": "Heart 104.9 FM",
+"country": "ZA",
+"wikidata": "Q5691867"
+},
+{
+"handle": "iol",
+"name": "Daily News",
+"country": "ZA",
+"wikidata": "Q5209317"
+},
+{
+"handle": "IOSNewsSA",
+"name": "The Independent on Saturday",
+"country": "ZA",
+"wikidata": "Q7741828"
+},
+{
+"handle": "IsolezweNews",
+"name": "Isolezwe",
+"country": "ZA",
+"wikidata": "Q3046933"
+},
+{
+"handle": "jacarandafm",
+"name": "Jacaranda 94.2",
+"country": "ZA",
+"wikidata": "Q6110477"
+},
+{
+"handle": "KrasnoeTV",
+"name": "KTV",
+"country": "ZA",
+"wikidata": "Q4238694"
+},
+{
+"handle": "kyknettv",
+"name": "kykNET",
+"country": "ZA",
+"wikidata": "Q3641939"
+},
+{
+"handle": "mailandguardian",
+"name": "Mail & Guardian",
+"country": "ZA",
+"wikidata": null
+},
+{
+"handle": "maroelamedia",
+"name": "Maroela Media",
+"country": "ZA",
+"wikidata": "Q19623442"
+},
+{
+"handle": "METROFMSA",
+"name": "Metro FM",
+"country": "ZA",
+"wikidata": "Q376774"
+},
+{
+"handle": "MiningWeekly",
+"name": "Mining Weekly",
+"country": "ZA",
+"wikidata": "Q6865538"
+},
+{
+"handle": "mirror_african",
+"name": "The African Mirror",
+"country": "ZA",
+"wikidata": "Q112844992"
+},
+{
+"handle": "mktv_",
+"name": "MK",
+"country": "ZA",
+"wikidata": "Q6716482"
+},
+{
+"handle": "mnet",
+"name": "M-Net",
+"country": "ZA",
+"wikidata": "Q2155995"
+},
+{
+"handle": "motswedingfm",
+"name": "Motsweding FM",
+"country": "ZA",
+"wikidata": "Q6918605"
+},
+{
+"handle": "News24",
+"name": "News24",
+"country": "ZA",
+"wikidata": null
+},
+{
+"handle": "noseweekmag",
+"name": "Noseweek",
+"country": "ZA",
+"wikidata": "Q7061780"
+},
+{
+"handle": "official_sabc1",
+"name": "SABC 1",
+"country": "ZA",
+"wikidata": "Q3459135"
+},
+{
+"handle": "Powerfm987",
+"name": "Power FM",
+"country": "ZA",
+"wikidata": "Q17083555"
+},
+{
+"handle": "Publicnewshub",
+"name": "The Public News Hub",
+"country": "ZA",
+"wikidata": "Q137883131"
+},
+{
+"handle": "pukfm936",
+"name": "PUK FM 93.6",
+"country": "ZA",
+"wikidata": "Q17084242"
+},
+{
+"handle": "radio2000_za",
+"name": "Radio 2000",
+"country": "ZA",
+"wikidata": "Q7280622"
+},
+{
+"handle": "Radio2000ZA",
+"name": "Radio 2000",
+"country": "ZA",
+"wikidata": "Q7280622"
+},
+{
+"handle": "radio702",
+"name": "Radio 702",
+"country": "ZA",
+"wikidata": "Q7280637"
+},
+{
+"handle": "radionfminfo",
+"name": "Radio NFM 98.1",
+"country": "ZA",
+"wikidata": "Q17085204"
+},
+{
+"handle": "rosestad1006",
+"name": "Radio Rosestad",
+"country": "ZA",
+"wikidata": "Q7281014"
+},
+{
+"handle": "s_africatimes",
+"name": "South Africa Times",
+"country": "ZA",
+"wikidata": "Q140746005"
+},
+{
+"handle": "SABC3",
+"name": "SABC 3",
+"country": "ZA",
+"wikidata": "Q3459137"
+},
+{
+"handle": "sabc_2",
+"name": "SABC 2",
+"country": "ZA",
+"wikidata": "Q3459136"
+},
+{
+"handle": "sabcchildren",
+"name": "SABC Children",
+"country": "ZA",
+"wikidata": "Q107630006"
+},
+{
+"handle": "SABCNews",
+"name": "SABC News",
+"country": "ZA",
+"wikidata": null
+},
+{
+"handle": "SABCNewsOnline",
+"name": "SABC News",
+"country": "ZA",
+"wikidata": "Q48767445"
+},
+{
+"handle": "SAfmRadio",
+"name": "SAfm",
+"country": "ZA",
+"wikidata": "Q3459220"
+},
+{
+"handle": "sajewishreport",
+"name": "Jewish Report",
+"country": "ZA",
+"wikidata": "Q6189925"
+},
+{
+"handle": "sarietydskrif",
+"name": "Sarie",
+"country": "ZA",
+"wikidata": "Q2074226"
+},
+{
+"handle": "smile904fm",
+"name": "Smile 90.4FM",
+"country": "ZA",
+"wikidata": "Q17090770"
+},
+{
+"handle": "Sony_Max_SA",
+"name": "Sony MAX",
+"country": "ZA",
+"wikidata": "Q19599651"
+},
+{
+"handle": "SowetanLIVE",
+"name": "The Sowetan",
+"country": "ZA",
+"wikidata": "Q262625"
+},
+{
+"handle": "sportatsabc",
+"name": "SABC Sport",
+"country": "ZA",
+"wikidata": "Q107584236"
+},
+{
+"handle": "supersportblitz",
+"name": "SuperSport",
+"country": "ZA",
+"wikidata": "Q3644483"
+},
+{
+"handle": "supersporttv",
+"name": "SuperSport",
+"country": "ZA",
+"wikidata": "Q3644483"
+},
+{
+"handle": "The_New_Age",
+"name": "The New Age",
+"country": "ZA",
+"wikidata": "Q7753492"
+},
+{
+"handle": "thecapeargus",
+"name": "Cape Argus",
+"country": "ZA",
+"wikidata": "Q2937243"
+},
+{
+"handle": "TheCitizen_News",
+"name": "The Citizen",
+"country": "ZA",
+"wikidata": "Q2750599"
+},
+{
+"handle": "themercurysa",
+"name": "The Mercury",
+"country": "ZA",
+"wikidata": "Q1955204"
+},
+{
+"handle": "TimesLIVE",
+"name": "TimesLIVE",
+"country": "ZA",
+"wikidata": "Q7769392"
+},
+{
+"handle": "trufm",
+"name": "Tru fm",
+"country": "ZA",
+"wikidata": "Q17111424"
+},
+{
+"handle": "TuksFM1072",
+"name": "Tuks FM",
+"country": "ZA",
+"wikidata": "Q17111453"
+},
+{
+"handle": "vocfm",
+"name": "Voice of the Cape",
+"country": "ZA",
+"wikidata": "Q7939581"
+},
+{
+"handle": "vumafm",
+"name": "Vuma FM",
+"country": "ZA",
+"wikidata": "Q17111663"
+},
+{
+"handle": "Yfm",
+"name": "YFM",
+"country": "ZA",
+"wikidata": "Q8045875"
+},
+{
+"handle": "zeeworldafrica",
+"name": "Zee World",
+"country": "ZA",
+"wikidata": "Q20648868"
+},
+{
+"handle": "KwachaNewsZm",
+"name": "Kwacha News",
+"country": "ZM",
+"wikidata": "Q139900495"
+},
+{
+"handle": "timesofzambia",
+"name": "Times of Zambia",
+"country": "ZM",
+"wikidata": "Q7806588"
+},
+{
+"handle": "zadama24",
+"name": "Zambia Daily Mail",
+"country": "ZM",
+"wikidata": "Q8065673"
+},
+{
+"handle": "zambezimagictv",
+"name": "Zambezi Magic",
+"country": "ZM",
+"wikidata": "Q96415978"
+}
+]

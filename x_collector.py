@@ -46,6 +46,11 @@ MAX_LOOKBACK_H = _env_int("X_MAX_LOOKBACK_HOURS", 72)
 OVERLAP_MIN = 10                                       # re-read the last 10 minutes; upserts dedupe
 MAX_PAGES = _env_int("X_MAX_PAGES_PER_QUERY", 15)
 MAX_TWEETS = _env_int("X_MAX_TWEETS_PER_RUN", 6000)
+# African media outlets' own accounts (media_accounts.json): every post kept, like a news feed, so a brand added later
+# already has what the press said about it on X. Their own cap, so they never take the brands' share.
+MEDIA_ACCOUNTS_FILE = os.environ.get("X_MEDIA_ACCOUNTS_FILE", os.path.join(os.path.dirname(os.path.abspath(__file__)), "media_accounts.json"))
+MEDIA_MAX_TWEETS = _env_int("X_MEDIA_MAX_TWEETS_PER_RUN", 1000)
+MEDIA_MAX_PAGES = _env_int("X_MEDIA_MAX_PAGES_PER_QUERY", 2)
 CONCURRENCY = _env_int("X_CONCURRENCY", 3)
 MAX_QUERY_CHARS = _env_int("X_MAX_QUERY_CHARS", 450)
 INCLUDE_RETWEETS = os.environ.get("X_INCLUDE_RETWEETS", "0") == "1"
@@ -879,9 +884,33 @@ def build_queries(brands: dict[str, dict]) -> list[dict]:
             queries.append({"kind": "brand", "body": " OR ".join(cur), "brands": sorted(cur_brands)})
     for topic, body in TOPIC_QUERIES.items():
         queries.append({"kind": "topic", "body": body, "brands": [], "topic": topic})
+    queries += media_queries(brands)
     for q in queries:
         q["key"] = hashlib.sha1(q["body"].encode()).hexdigest()[:16]
     return queries
+
+
+def media_accounts() -> list[dict]:
+    """[{handle, name, country}] from media_accounts.json; none when the file is missing or X_MEDIA_MAX_TWEETS_PER_RUN=0."""
+    if MEDIA_MAX_TWEETS <= 0 or not os.path.exists(MEDIA_ACCOUNTS_FILE):
+        return []
+    with open(MEDIA_ACCOUNTS_FILE, encoding="utf-8") as fh:
+        return [a for a in json.load(fh) if HANDLE_RE.match(a.get("handle") or "")]
+
+
+def media_queries(brands: dict[str, dict]) -> list[dict]:
+    """from:a OR from:b ... packed like the brand searches; a brand's own handle is searched with the brand already."""
+    taken = {h.lower() for b in brands.values() for h in b.get("handles", [])}
+    atoms = [f"from:{a['handle']}" for a in media_accounts() if a["handle"].lower() not in taken]
+    out, cur = [], []
+    for a in dict.fromkeys(atoms):
+        if cur and len(" OR ".join(cur + [a])) + 60 > MAX_QUERY_CHARS:
+            out.append(cur)
+            cur = []
+        cur.append(a)
+    if cur:
+        out.append(cur)
+    return [{"kind": "media", "body": " OR ".join(c), "brands": [], "topic": "media"} for c in out]
 
 
 def full_query(q: dict, since: dt.datetime) -> str:
@@ -1424,10 +1453,15 @@ class XCollector:
             return None
         return None
 
-    async def pages_twitterapi(self, query: str, since: dt.datetime):
+    def room(self, media: bool) -> int:
+        """Tweets this run may still fetch: the brands and the media accounts each have their own cap."""
+        return MEDIA_MAX_TWEETS - self.stats["media_fetched"] if media else MAX_TWEETS - self.stats["brand_fetched"]
+
+    async def pages_twitterapi(self, query: str, since: dt.datetime, media: bool = False):
         """Yields lists of raw tweets, one per page, until a stop condition."""
         cursor, pages, seen_cursors = "", 0, set()
-        while pages < MAX_PAGES and self.stats["fetched"] < MAX_TWEETS and not self.fatal:
+        cap = MEDIA_MAX_PAGES if media else MAX_PAGES
+        while pages < cap and self.room(media) > 0 and not self.fatal:
             params = {"query": query, "queryType": "Latest"}
             if cursor:
                 params["cursor"] = cursor
@@ -1445,13 +1479,13 @@ class XCollector:
                 return
             seen_cursors.add(cursor)
             await asyncio.sleep(0.3)
-        if pages >= MAX_PAGES:
+        if pages >= cap and not media:
             log.info(f"  page cap ({MAX_PAGES}) hit — raise X_MAX_PAGES_PER_QUERY if this happens every run")
 
     # ── Apify (apidojo/tweet-scraper by default) ──
-    async def pages_apify(self, query: str, since: dt.datetime):
+    async def pages_apify(self, query: str, since: dt.datetime, media: bool = False):
         """One actor run per query. Apify bills per tweet returned, so maxItems is the cost cap."""
-        remaining = MAX_TWEETS - self.stats["fetched"]
+        remaining = self.room(media)
         limit = min(APIFY_X_MAX_ITEMS, remaining)
         if limit < APIFY_X_MIN_ITEMS:                         # actor has a minimum per run — don't start one
             return
@@ -1497,6 +1531,7 @@ class XCollector:
     # ── shared processing ──
     def process(self, raw: list[dict], q: dict, since: dt.datetime, kept: list, newest):
         self.stats["fetched"] += len(raw)
+        self.stats["media_fetched" if q["kind"] == "media" else "brand_fetched"] += len(raw)
         for t in raw:
             tw = parse_tweet(t)
             if not tw:
@@ -1527,7 +1562,7 @@ class XCollector:
                 used = self.backend
                 pager = self.pages_apify if used == "apify" else self.pages_twitterapi
                 try:
-                    async for raw in pager(query, since):
+                    async for raw in pager(query, since, media=q["kind"] == "media"):
                         newest = self.process(raw, q, since, kept, newest)
                     break
                 except SwitchBackend:
@@ -1554,9 +1589,10 @@ class XCollector:
             state = await load_state(conn)
         now = now_utc()
         floor = now - dt.timedelta(hours=MAX_LOOKBACK_H)
-        log.info(f"{len(self.brands)} brands → {len(queries)} queries via {self.backend}; caps: "
+        log.info(f"{len(self.brands)} brands → {len(queries)} queries via {self.backend} "
+                 f"({sum(1 for q in queries if q['kind'] == 'media')} of media accounts); caps: "
                  f"{MAX_PAGES} pages/query (twitterapi.io), {APIFY_X_MAX_ITEMS} tweets/query (Apify), "
-                 f"{MAX_TWEETS} tweets/run")
+                 f"{MAX_TWEETS} tweets/run for brands, {MEDIA_MAX_TWEETS} for media accounts")
         tasks = []
         for q in queries:
             last = state.get(q["key"])
@@ -1568,7 +1604,7 @@ class XCollector:
                 log.error(f"Query failed: {r!r}")
                 self.stats["query_errors"] += 1
         self.stats["queries"] = len(queries)
-        if self.stats["fetched"] >= MAX_TWEETS:
+        if self.stats["brand_fetched"] >= MAX_TWEETS:
             log.warning(f"Per-run cap of {MAX_TWEETS} tweets reached — remaining queries skipped")
         return self.stats
 
@@ -1610,7 +1646,9 @@ def dry_run() -> int:
     for q in queries:
         label = ", ".join(q["brands"]) if q["brands"] else f"topic: {q['topic']}"
         print(f"[{label}]\n  {full_query(q, since)}\n")
-    worst = min(MAX_TWEETS, len(queries) * MAX_PAGES * 20)
+    media = sum(1 for q in queries if q["kind"] == "media")
+    print(f"{media} searches of {len(media_accounts())} media accounts, capped at {MEDIA_MAX_TWEETS} tweets a run")
+    worst = min(MAX_TWEETS, (len(queries) - media) * MAX_PAGES * 20) + min(MEDIA_MAX_TWEETS, media * MEDIA_MAX_PAGES * 20)
     print(f"Caps: {MAX_PAGES} pages/search (~20 tweets each), {MAX_TWEETS} tweets/run")
     print(f"Worst case per run: {worst} tweets ≈ ${worst / 1000 * COST_PER_1K['twitterapi']:.2f} on twitterapi.io, "
           f"${min(MAX_TWEETS, len(queries) * APIFY_X_MAX_ITEMS) / 1000 * COST_PER_1K['apify']:.2f} on Apify")

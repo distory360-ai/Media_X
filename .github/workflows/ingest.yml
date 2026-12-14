@@ -29,6 +29,7 @@ jobs:
       INTERNAL_API_KEY: ${{ secrets.INTERNAL_API_KEY }}    # same value as on Render: adds every brand MediaPulse clients track
       X_MAX_TWEETS_PER_RUN: "2000"      # hard cap per run: ≈ $0.30 on twitterapi.io, ≈ $0.80 on Apify
       X_MAX_PAGES_PER_QUERY: "15"
+      X_MEDIA_MAX_TWEETS_PER_RUN: "1000" # 450 African media accounts (media_accounts.json), their own cap: ≈ $0.15 a run; 0 = off
       APIFY_X_MAX_ITEMS: "300"
       X_INITIAL_LOOKBACK_HOURS: "24"
       # BRANDS_FILE: brands.json        # uncomment after adding a brands.json (extra brands, no code edits)
