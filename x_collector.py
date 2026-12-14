@@ -83,6 +83,8 @@ MIN_TRACKED_TERM_CHARS = 4                                  # shorter terms matc
 #             are dropped with a warning). Used for @mentions, replies and the brand's own posts.
 #   hashtags  without #
 #   context   optional: for ambiguous names, at least one of these words must also appear
+#   search    optional: X search atoms used instead of the terms, for a name too common to search alone
+#             ("Carrefour" alone returns France; its search adds Kenyan places)
 #   client    True = paying client (gets alerts, negative watch, X_ONLY_CLIENTS mode)
 # Handles marked "verify" are my best knowledge, not checked against X — confirm them once.
 # Add brands without editing code via BRANDS_FILE (same shape, JSON) or EXTRA_BRANDS.
@@ -107,6 +109,22 @@ BRANDS: dict[str, dict] = {
                                     "country": "AF", "client": True},
     "Science for Africa Foundation": {"terms": ["Science for Africa Foundation", "SFA Foundation"],
                                       "handles": [], "hashtags": [], "country": "AF", "client": True},
+    # Kenyan retail, bakery and legal clients (added 14 Dec 2026)
+    "Naivas": {"terms": ["Naivas", "Naivas Supermarket"], "handles": ["naivas_kenya"], "hashtags": ["Naivas"],   # verify
+               "country": "KE", "client": True},
+    "Quickmart": {"terms": ["Quickmart", "Quick Mart Kenya"], "handles": ["QuickmartKenya"], "hashtags": ["Quickmart"],  # verify
+                  "country": "KE", "client": True},
+    "Carrefour Kenya": {"terms": ["Carrefour Kenya", "Carrefour"], "handles": [], "hashtags": ["CarrefourKenya"],
+                        "search": ['"Carrefour Kenya"', "(Carrefour (Kenya OR Nairobi OR Mombasa OR Kisumu OR Nakuru OR Ksh))"],
+                        "context": ["Kenya", "Kenyan", "Nairobi", "Mombasa", "Kisumu", "Nakuru", "Eldoret", "Ksh", "KES",
+                                    "Majid Al Futtaim", "Two Rivers", "Sarit", "Westgate", "Uganda", "Kampala"],
+                        "country": "KE", "client": True},
+    "Broadway Bakery": {"terms": ["Broadway Bakery", "Broadways Bakery", "Broadways Bread", "Broadway Bread"],
+                        "handles": [], "hashtags": [], "country": "KE", "client": True},
+    "Supa Loaf": {"terms": ["Supa Loaf", "Supaloaf", "Superloaf", "Super Loaf", "Mini Bakeries"], "handles": [],
+                  "hashtags": ["Supaloaf"], "country": "KE", "client": True},
+    "MNO Advocates": {"terms": ["MNO Advocates", "MNO Advocates LLP"], "handles": [], "hashtags": [],
+                      "country": "KE", "client": True},
     # ── Kenya ──
     "Airtel Kenya": {"terms": ["Airtel Kenya", "Airtel Money"], "handles": ["AIRTEL_KE"], "hashtags": [],  # verify
                      "country": "KE"},
@@ -842,7 +860,7 @@ def build_queries(brands: dict[str, dict]) -> list[dict]:
     for name, b in brands.items():
         group = "tracked" if b.get("tracked") else f"client:{name}" if b.get("client") else "other"
         seen = set()
-        for a in ([q_atom(t) for t in b["terms"]] + [f"@{h}" for h in b["handles"]] +
+        for a in ((b.get("search") or [q_atom(t) for t in b["terms"]]) + [f"@{h}" for h in b["handles"]] +
                   [f"from:{h}" for h in b["handles"]] + [f"#{t}" for t in b["hashtags"]]):
             if a.lower() not in seen:
                 seen.add(a.lower())
