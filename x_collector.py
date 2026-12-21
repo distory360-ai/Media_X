@@ -40,6 +40,7 @@ def _env_int(name: str, default: int) -> int:
 API_KEY = os.environ.get("X_BEARER_TOKEN") or os.environ.get("TWITTERAPI_IO_KEY") or ""
 RAW_DB_URL = os.environ.get("DATABASE_URL") or os.environ.get("DB_URL") or ""
 SEARCH_URL = "https://api.twitterapi.io/twitter/tweet/advanced_search"
+SEARCH_GONE = "twitterapi.io advanced_search is gone (HTTP 410)"
 
 INITIAL_LOOKBACK_H = _env_int("X_INITIAL_LOOKBACK_HOURS", 24)
 MAX_LOOKBACK_H = _env_int("X_MAX_LOOKBACK_HOURS", 72)
@@ -1432,6 +1433,10 @@ class XCollector:
                 continue
             if r.status_code == 200:
                 return r.json()
+            if r.status_code == 410:
+                # This endpoint is gone. Don't treat it as an empty page or start a paid actor.
+                self.fatal = SEARCH_GONE
+                raise FatalAPIError(self.fatal)
             if r.status_code in (401, 402, 403):
                 # bad key / out of credits / forbidden — retrying only burns time
                 msg = f"twitterapi.io HTTP {r.status_code}: {r.text[:200]}"
@@ -1691,8 +1696,10 @@ async def main() -> int:
                 note = "twitterapi.io refused (credits/key) — finished on Apify"
             if collector.fatal:
                 status, note = "failed", collector.fatal
-                log.error(f"Stopped early: {collector.fatal} (top up twitterapi.io, or set APIFY_TOKEN "
-                          "so the run can fall back to Apify)")
+                hint = "" if collector.fatal == SEARCH_GONE else (
+                    " (top up twitterapi.io, or set APIFY_TOKEN so the run can fall back to Apify)"
+                )
+                log.error("Stopped early: %s%s", collector.fatal, hint)
             await send_alerts(pool, http)
     except Exception as exc:
         status, note = "failed", repr(exc)
